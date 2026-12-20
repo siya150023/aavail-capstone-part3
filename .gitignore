@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# raw data (161 MB) is not versioned - see scripts/get_data.sh
+data/*
+!data/.gitkeep
+# model artefacts and live logs are produced at run time
+models/*
+!models/.gitkeep
+logs/*
+!logs/.gitkeep

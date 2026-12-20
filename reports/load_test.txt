@@ -1,0 +1,2 @@
+{'requests': 600, 'workers': 20, 'throughput_rps': 110.1, 'p50_ms': 171.2, 'p95_ms': 232.1, 'max_ms': 244.1, 'errors': 0}
+{'requests': 300, 'workers': 5, 'throughput_rps': 118.0, 'p50_ms': 40.7, 'p95_ms': 50.5, 'max_ms': 56.1, 'errors': 0}
